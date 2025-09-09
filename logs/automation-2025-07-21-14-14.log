@@ -1,0 +1,48 @@
+11:59:03.926 [main] INFO  testCases.TC_001_AccountRegistrationTest - ******TC_001_AccountRegistrationTest*********
+11:59:04.065 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+11:59:04.588 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+11:59:04.590 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+11:59:06.378 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+11:59:06.452 [main] INFO  testCases.TC_001_AccountRegistrationTest - ****finished TC_001_AccountRegistrationTest ****
+12:33:12.766 [main] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+12:33:13.101 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+12:33:13.515 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+12:33:13.518 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+12:33:15.354 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+12:33:15.419 [main] INFO  testCases.TC_001_AccountRegistrationTest - ****finished TC_001_AccountRegistrationTest ****
+12:33:43.986 [main] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+12:33:44.125 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+12:33:44.538 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+12:33:44.541 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+12:33:45.429 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+12:33:46.437 [main] ERROR testCases.TC_001_AccountRegistrationTest - Test failed
+12:33:46.437 [main] DEBUG testCases.TC_001_AccountRegistrationTest - Debug logs
+14:03:38.183 [TestNG-tests-2] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+14:03:38.548 [TestNG-tests-2] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+14:03:39.121 [TestNG-tests-2] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+14:03:39.126 [TestNG-tests-2] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+14:03:41.039 [TestNG-tests-2] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+14:03:41.104 [TestNG-tests-2] ERROR testCases.TC_001_AccountRegistrationTest - Test failed
+14:03:41.108 [TestNG-tests-2] DEBUG testCases.TC_001_AccountRegistrationTest - Debug logs
+14:03:41.426 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+14:03:41.659 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+14:03:42.416 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+14:03:42.417 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+14:03:45.932 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+14:03:46.066 [TestNG-tests-1] ERROR testCases.TC_001_AccountRegistrationTest - Test failed
+14:03:46.069 [TestNG-tests-1] DEBUG testCases.TC_001_AccountRegistrationTest - Debug logs
+14:03:46.103 [TestNG-tests-3] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+14:03:46.557 [TestNG-tests-3] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+14:03:47.223 [TestNG-tests-3] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+14:03:47.231 [TestNG-tests-3] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+14:03:49.157 [TestNG-tests-3] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+14:03:49.191 [TestNG-tests-3] ERROR testCases.TC_001_AccountRegistrationTest - Test failed
+14:03:49.191 [TestNG-tests-3] DEBUG testCases.TC_001_AccountRegistrationTest - Debug logs
+14:12:52.103 [main] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
+14:12:52.469 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on my account***
+14:12:52.906 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***clicked on Register***
+14:12:52.909 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***providing customer details***
+14:12:54.837 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***validating expected message***
+14:12:54.896 [main] ERROR testCases.TC_001_AccountRegistrationTest - Test failed
+14:12:54.896 [main] DEBUG testCases.TC_001_AccountRegistrationTest - Debug logs
+14:14:18.435 [main] INFO  testCases.TC_001_AccountRegistrationTest - ******starting TC_001_AccountRegistrationTest*********
